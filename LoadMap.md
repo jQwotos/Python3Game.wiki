@@ -9,7 +9,8 @@ Each column holds individual row items, therefore
 [["t", "t", "t"]["o", "o", "o"]["x", "x", "x"]
 ``` 
 will render
-t|t|t
---- | --- |---
-o|o|o
-x|x|x
+```python
+ttt
+ooo
+xxx
+```python
