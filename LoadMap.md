@@ -9,6 +9,6 @@ Each column holds individual row items, therefore
 [["t", "t", "t"]["o", "o", "o"]["x", "x", "x"]
 ``` 
 will render
-ttt
-ooo
-xxx
+t|t|t
+o|o|o
+x|x|x
