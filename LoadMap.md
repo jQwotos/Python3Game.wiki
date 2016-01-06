@@ -10,5 +10,6 @@ Each column holds individual row items, therefore
 ``` 
 will render
 t|t|t
+---|---|---
 o|o|o
 x|x|x
